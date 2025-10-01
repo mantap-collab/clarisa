@@ -1,0 +1,136 @@
+html, body {
+  height: 100vh;
+  margin: 0;
+  padding:  0;
+}
+
+table{
+  table-Layout: flex;
+  padding: 5px;
+  margin: 5px;
+}
+h1{
+  font-family: ANIMALS;
+  color: orangered ;
+  font-size: 40px;
+  text-align: center;
+}
+body{
+  background-color: lightcyan;
+}
+p{
+  font-family: sans-serif;
+  color: #426;
+  font-size: 20px;
+  text-align: center;
+
+}
+ ul{
+  display: flex;
+  list-style: none;
+  gap: 220px;
+  margin: 2;
+  padding: 2;
+  align-content: right;
+ }
+  ul li{
+    font-family: Magneto;
+    font-size: 40px;
+    font-style: bold;
+    color: darkblue;
+    align-content: center;
+  }
+
+  nav{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    list-style-type: none; /* menghapus bullet point */
+    padding: 0;
+  }
+
+  nav a:hover {
+    text-decoration: none; /* menghapus garis bawah default */
+    color: #333;
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    padding: 5px;
+    position: relative;
+    transition: color 0.3s ease; /* transisi halus untuk perubahan warna */
+  }
+
+  nav a:hover {
+    color: orangered; /* mengubah warna teks menjadi biru saat hover */
+  }
+
+  nav a: :after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 5px;
+    width: 100%;
+    height: 3px;
+    background-color: #007bff; /* warna garis bawah */
+    transform: scaleX(0); /* garis bawah awal tidak terlihat */
+    transform-origin: bottom right;
+    transition: transform 0.3s ease-out; /* transisi halus untuk animasi garis */
+  }
+
+  nav a:hover: :after {
+    transform: scaleX(1); /* garis bawah muncul saat hover */
+    transform-origin: bottom left;
+  }
+
+
+  img {
+    display: block; /* mengubah gambar menjadi elemen block */
+    margin-left: auto;
+    margin-right: auto;
+  }
+  img {
+    transition: transform 0.3s ease, box-shadow 0.3s ease; /* transisi untuk efek yang halus */
+  }
+
+  img:hover {
+    transform:  scale(1.1); /* memperbesar gambar 10% */
+    box-shadow: 0.8px 16px rgba(0, 0, 0, 0.2); /* menambahkan bayangan */
+  }
+  nav a:hover: :after {
+    transform: scaleX(1); /* garis bawah muncul saat hover */
+    transform-origin: bottom left;
+  }
+
+  img {
+    display: block; /* mengubah gambar menjadi elemen block */
+    margin-left: auto;
+    margin-right: auto;
+  }
+  img {
+  transition: transform 0.3s ease, box-shadow 0.3s ease; /* transisi untuk efek yang halus */
+  }
+
+  img:hover {
+    transform: scale(1.1); /* memperbesar gambar */
+    box-shadow: 0.8px 16px rgba(0, 0, 0, 2); /* menambahkan bayangan */
+  }
+
+  footer {
+    background-color: #557;
+    color: white;
+    padding: 20px;
+    text-align: center;
+  }
+  }
+  }
+
+
+
+}
+  }
+  }
+  }
+  }
+  }
+  }
+  }
+  }
